@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntertainmentRequest xmlns="https://www.example.com"
+                      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                      xsi:schemaLocation="https://www.example.com entertainment.xsd">
+    <Entertainment>
+        <Director>Christopher Nolan</Director>
+        <Genre>Sci-Fi</Genre>
+        <AccountNumber>987654321</AccountNumber>
+        <MovieName>12.5</MovieName>
+        <ReleaseDate>2023-07-15</ReleaseDate>
+    </Entertainment>
+</EntertainmentRequest>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BankingRequest xmlns="https://www.example.com"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="https://www.example.com banking.xsd">
+    <Banking>
+        <AccountBalance>50000</AccountBalance>
+        <AccountName>Maria Santos</AccountName>
+        <AccountNumber>123456789</AccountNumber>
+        <BankName>BDO</BankName>
+        <TransactionRecords>12</TransactionRecords>
+    </Banking>
+</BankingRequest>
